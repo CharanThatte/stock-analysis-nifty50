@@ -1,0 +1,22 @@
+TCS:
+  - Date: 2024-01-02
+    Open: 3800
+    High: 3850
+    Low: 3780
+    Close: 3820
+    Volume: 1200000
+
+  - Date: 2024-01-03
+    Open: 3820
+    High: 3860
+    Low: 3800
+    Close: 3840
+    Volume: 1350000
+
+INFY:
+  - Date: 2024-01-02
+    Open: 1450
+    High: 1480
+    Low: 1440
+    Close: 1475
+    Volume: 2200000
